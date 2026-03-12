@@ -1,0 +1,17 @@
+<svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+  <!-- Hexagonal prism shape — cube-inspired geometric icon for IDR -->
+
+  <!-- Main body -->
+  <polygon points="40,8 68,24 68,56 40,72 12,56 12,24" fill="#FF6B00"/>
+
+  <!-- Top face shading (darker) -->
+  <polygon points="40,8 68,24 40,40 12,24" fill="rgba(0,0,0,0.22)"/>
+
+  <!-- Right face shading (subtle) -->
+  <polygon points="40,40 68,24 68,56 40,72" fill="rgba(0,0,0,0.10)"/>
+
+  <!-- Internal structure lines (suggest grid / risk framework) -->
+  <line x1="40" y1="8"  x2="40" y2="72" stroke="white" stroke-width="1.2" opacity="0.35"/>
+  <line x1="12" y1="24" x2="68" y2="24" stroke="white" stroke-width="1.2" opacity="0.25"/>
+  <line x1="12" y1="56" x2="68" y2="56" stroke="white" stroke-width="1.2" opacity="0.25"/>
+</svg>
